@@ -1,0 +1,6 @@
+@PDFMergerSplitter_HostAddress = http://localhost:5123
+
+GET {{PDFMergerSplitter_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
